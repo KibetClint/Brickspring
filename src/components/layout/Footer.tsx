@@ -21,9 +21,9 @@ const Footer = () => {
       <div className="container mx-auto px-4 lg:px-8 py-16 relative">
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4">
-            <h3 className="font-display font-bold text-2xl mb-4">
-              <span className="text-gradient-accent">Brickspring</span>
-            </h3>
+            <h4 className="font-semibold text-sm uppercase tracking-wider mb-4 text-accent-light">
+              Brickspring
+            </h4>
             <p className="text-primary-foreground/70 mb-6 leading-relaxed text-sm">
               Leading provider of weighing solutions, software, and technology
               services trusted by industries across Kenya and beyond.
