@@ -1,4 +1,16 @@
-import { Scale, Monitor, Printer, Wifi, Code, Shield, Clock, DollarSign, Video, ParkingCircle } from "lucide-react";
+/* eslint-disable @typescript-eslint/no-explicit-any */
+import {
+  Scale,
+  Monitor,
+  Printer,
+  Wifi,
+  Code,
+  Shield,
+  Clock,
+  DollarSign,
+  Video,
+  ParkingCircle,
+} from "lucide-react";
 import hangingScaleFront from "@/assets/products/hanging-scale-front.jpg";
 import hangingScaleSide from "@/assets/products/hanging-scale-side.jpg";
 import hangingScaleDetail from "@/assets/products/hanging-scale-detail.jpg";
@@ -10,17 +22,17 @@ import printerSide from "@/assets/products/printer-side.jpg";
 import cctvCameraImg from "@/assets/products/cctv-camera.jpg";
 import barcodeScannerImg from "@/assets/products/barcode-scanner.jpg";
 import palletTruckScale from "@/assets/products/pallet-truck-scale.jpg";
-import platformScale from "@/assets/products/platform-scale.jpg";
-import electronicScale from "@/assets/products/electronic-scale.jpg";
+import platformScale from "@/assets/products/weighing/Checker-Plate-Platform-Floor-Weight-Scale.png";
+import electronicScale from "@/assets/products/weighing/Electronic Platform Scale.webp";
 import palletWeighing from "@/assets/products/pallet-weighing.jpg";
-import weighspringSoftware from "@/assets/products/weighspring-software.jpg";
-import timespringSoftware from "@/assets/products/timespring-software.jpg";
+import weighspringSoftware from "@/assets/products/software/cctv-weighspring.png";
+import timespringSoftware from "@/assets/products/software/TimeSpringMockup.jpg";
 import payrollspringSoftware from "@/assets/products/payrollspring-software.jpg";
-import secuspringSoftware from "@/assets/products/secuspring-software.jpg";
+import secuspringSoftware from "@/assets/products/software/secuspring.png";
 import safetyspringSoftware from "@/assets/products/safetyspring-software.jpg";
 import parkspringSoftware from "@/assets/products/parkspring-software.jpg";
 
-import androidPosImg from "@/assets/products/android-pos.jpg";
+import androidPosImg from "@/assets/products/hardware/POS.jpeg";
 import networkEquipmentImg from "@/assets/products/network-equipment.jpg";
 import accessoriesImg from "@/assets/products/accessories.jpg";
 import cctvDomeImg from "@/assets/products/cctv-dome.jpg";
@@ -73,14 +85,20 @@ export const productsData: Product[] = [
     categoryUrl: "/products/weighing-equipment",
     capacity: "Up to 2000 kg",
     price: 45000,
-    description: "Heavy-duty hanging scale with wireless connectivity and high-precision load cell technology.",
+    description:
+      "Heavy-duty hanging scale with wireless connectivity and high-precision load cell technology.",
     icon: Scale,
-    images: [hangingScaleFront, hangingScaleSide, hangingScaleDetail, weighingEquipment],
+    images: [
+      hangingScaleFront,
+      hangingScaleSide,
+      hangingScaleDetail,
+      weighingEquipment,
+    ],
     highlights: [
       "Wireless connectivity up to 100m range",
       "High-precision load cell technology",
       "IP65 waterproof rating for harsh environments",
-      "100+ hours battery life"
+      "100+ hours battery life",
     ],
     specifications: [
       "Capacity: 2000 kg",
@@ -90,8 +108,8 @@ export const productsData: Product[] = [
       "Wireless range: 100m",
       "IP Rating: IP65",
       "Operating Temperature: -10°C to 40°C",
-      "Material: Aluminum alloy housing"
-    ]
+      "Material: Aluminum alloy housing",
+    ],
   },
   {
     slug: "ss-indicator-bluetooth",
@@ -100,14 +118,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/weighing-equipment",
     capacity: "Digital weighing indicator",
     price: 18500,
-    description: "Stainless steel indicator with Bluetooth connectivity for seamless data transfer.",
+    description:
+      "Stainless steel indicator with Bluetooth connectivity for seamless data transfer.",
     icon: Scale,
     images: [indicatorFront, indicatorBack, weighingEquipment],
     highlights: [
       "Bluetooth 5.0 for wireless data transfer",
       "Corrosion-resistant stainless steel",
       "Multiple unit conversions",
-      "Data logging capability"
+      "Data logging capability",
     ],
     specifications: [
       "Connectivity: Bluetooth 5.0",
@@ -117,8 +136,8 @@ export const productsData: Product[] = [
       "Data Logging: Up to 10,000 records",
       "Battery: Rechargeable Li-ion",
       "Dimensions: 250x180x80mm",
-      "Power Supply: AC/DC adapter included"
-    ]
+      "Power Supply: AC/DC adapter included",
+    ],
   },
   {
     slug: "scs-pallet-truck-scale",
@@ -127,14 +146,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/weighing-equipment",
     capacity: "Up to 3000 kg",
     price: 120000,
-    description: "Portable pallet truck with integrated weighing system for on-the-go measurements.",
+    description:
+      "Portable pallet truck with integrated weighing system for on-the-go measurements.",
     icon: Scale,
     images: [palletTruckScale, weighingEquipment],
     highlights: [
       "Mobile weighing solution",
       "Easy-to-read digital display",
       "Tare function for net weight",
-      "Durable steel construction"
+      "Durable steel construction",
     ],
     specifications: [
       "Capacity: 3000 kg",
@@ -144,8 +164,8 @@ export const productsData: Product[] = [
       "Display: Digital LED",
       "Functions: Tare, Hold, Accumulate",
       "Wheel Material: Polyurethane",
-      "Certification: CE approved"
-    ]
+      "Certification: CE approved",
+    ],
   },
   {
     slug: "checkered-plate-platform-scale",
@@ -154,14 +174,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/weighing-equipment",
     capacity: "Up to 5000 kg",
     price: 185000,
-    description: "Heavy-duty platform scale with anti-slip checkered plate surface.",
+    description:
+      "Heavy-duty platform scale with anti-slip checkered plate surface.",
     icon: Scale,
     images: [platformScale, weighingEquipment],
     highlights: [
       "Anti-slip checkered plate surface",
       "Includes loading ramp",
       "Stainless steel load cells",
-      "High accuracy for industrial use"
+      "High accuracy for industrial use",
     ],
     specifications: [
       "Capacity: 5000 kg",
@@ -171,8 +192,8 @@ export const productsData: Product[] = [
       "Ramp: Included",
       "Load Cells: 4x Stainless steel",
       "Indicator: Separate digital display",
-      "Material: Mild steel painted"
-    ]
+      "Material: Mild steel painted",
+    ],
   },
   {
     slug: "electronic-platform-scale",
@@ -181,14 +202,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/weighing-equipment",
     capacity: "Various capacities",
     price: 35000,
-    description: "Versatile electronic platform scale suitable for commercial and industrial applications.",
+    description:
+      "Versatile electronic platform scale suitable for commercial and industrial applications.",
     icon: Scale,
     images: [electronicScale, weighingEquipment],
     highlights: [
       "Multiple capacity options available",
       "RS232/USB connectivity",
       "Overload protection",
-      "Easy calibration"
+      "Easy calibration",
     ],
     specifications: [
       "Capacities: 500kg, 1000kg, 2000kg, 3000kg",
@@ -198,8 +220,8 @@ export const productsData: Product[] = [
       "Protection: Overload indicator",
       "Connectivity: RS232/USB",
       "Power: AC adapter or battery",
-      "Warranty: 2 years"
-    ]
+      "Warranty: 2 years",
+    ],
   },
   {
     slug: "pallet-weighing-scale",
@@ -208,14 +230,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/weighing-equipment",
     capacity: "Up to 10000 kg",
     price: 250000,
-    description: "Industrial-grade pallet weighing system with advanced load cell technology.",
+    description:
+      "Industrial-grade pallet weighing system with advanced load cell technology.",
     icon: Scale,
     images: [palletWeighing, weighingEquipment],
     highlights: [
       "Heavy-duty 10-ton capacity",
       "IP68 waterproof load cells",
       "Remote display option",
-      "Printer compatible"
+      "Printer compatible",
     ],
     specifications: [
       "Capacity: 10000 kg",
@@ -225,8 +248,8 @@ export const productsData: Product[] = [
       "Display: Remote option available",
       "Printer: Thermal printer compatible",
       "Certification: Trade approved",
-      "Installation: Professional required"
-    ]
+      "Installation: Professional required",
+    ],
   },
 
   // Software Products
@@ -238,14 +261,15 @@ export const productsData: Product[] = [
     subtitle: "Weighbridge Management System",
     price: 150000,
     priceLabel: "per license",
-    description: "Comprehensive weighbridge management software for automated vehicle weighing, ticketing, and reporting.",
+    description:
+      "Comprehensive weighbridge management software for automated vehicle weighing, ticketing, and reporting.",
     icon: Code,
     images: [weighspringSoftware],
     highlights: [
       "Automated vehicle weighing",
       "Real-time data processing",
       "Customizable reporting",
-      "Multi-user access control"
+      "Multi-user access control",
     ],
     specifications: [
       "Platform: Windows 10/11",
@@ -255,7 +279,7 @@ export const productsData: Product[] = [
       "Integration: API available",
       "Users: Unlimited concurrent",
       "License: Per site",
-      "Support: 24/7 available"
+      "Support: 24/7 available",
     ],
     features: [
       "Automated ticket generation",
@@ -263,8 +287,8 @@ export const productsData: Product[] = [
       "Real-time monitoring dashboard",
       "SMS/Email notifications",
       "Mobile app companion",
-      "Cloud backup"
-    ]
+      "Cloud backup",
+    ],
   },
   {
     slug: "timespring",
@@ -274,14 +298,15 @@ export const productsData: Product[] = [
     subtitle: "Time-released Messaging Platform",
     price: 75000,
     priceLabel: "per license",
-    description: "Time-released messaging system for scheduled communications and automated notifications.",
+    description:
+      "Time-released messaging system for scheduled communications and automated notifications.",
     icon: Clock,
     images: [timespringSoftware],
     highlights: [
       "Scheduled message delivery",
       "Multi-channel support",
       "Template management",
-      "Analytics dashboard"
+      "Analytics dashboard",
     ],
     specifications: [
       "Platform: Cloud-based",
@@ -291,7 +316,7 @@ export const productsData: Product[] = [
       "API: RESTful",
       "Storage: Encrypted",
       "Uptime: 99.9% SLA",
-      "Scaling: Auto-scaling"
+      "Scaling: Auto-scaling",
     ],
     features: [
       "Message scheduling",
@@ -299,8 +324,8 @@ export const productsData: Product[] = [
       "Delivery tracking",
       "Multi-language support",
       "Bulk messaging",
-      "Analytics reporting"
-    ]
+      "Analytics reporting",
+    ],
   },
   {
     slug: "payrollspring",
@@ -310,14 +335,15 @@ export const productsData: Product[] = [
     subtitle: "Payroll Processing System",
     price: 95000,
     priceLabel: "per license",
-    description: "Automated payroll processing system with tax compliance and employee self-service portal.",
+    description:
+      "Automated payroll processing system with tax compliance and employee self-service portal.",
     icon: DollarSign,
     images: [payrollspringSoftware],
     highlights: [
       "Automated payroll calculation",
       "Tax compliance management",
       "Employee self-service portal",
-      "Direct deposit support"
+      "Direct deposit support",
     ],
     specifications: [
       "Platform: Web-based",
@@ -327,7 +353,7 @@ export const productsData: Product[] = [
       "Security: Bank-level encryption",
       "Mobile: iOS & Android apps",
       "Users: Unlimited employees",
-      "Support: Dedicated account manager"
+      "Support: Dedicated account manager",
     ],
     features: [
       "Automated calculations",
@@ -335,8 +361,8 @@ export const productsData: Product[] = [
       "Expense tracking",
       "Performance reviews",
       "Document management",
-      "Multi-currency"
-    ]
+      "Multi-currency",
+    ],
   },
   {
     slug: "secuspring",
@@ -346,14 +372,15 @@ export const productsData: Product[] = [
     subtitle: "Security Management Module",
     price: 120000,
     priceLabel: "per license",
-    description: "Comprehensive security management module with access control and monitoring capabilities.",
+    description:
+      "Comprehensive security management module with access control and monitoring capabilities.",
     icon: Shield,
     images: [secuspringSoftware],
     highlights: [
       "Access control management",
       "Real-time monitoring",
       "Incident reporting",
-      "Visitor management"
+      "Visitor management",
     ],
     specifications: [
       "Platform: Windows/Linux",
@@ -363,7 +390,7 @@ export const productsData: Product[] = [
       "Storage: Scalable",
       "Mobile: Native apps",
       "Integration: 3rd party systems",
-      "Backup: Automatic daily"
+      "Backup: Automatic daily",
     ],
     features: [
       "Access control",
@@ -371,8 +398,8 @@ export const productsData: Product[] = [
       "Incident management",
       "Visitor logging",
       "Alert system",
-      "Patrol tracking"
-    ]
+      "Patrol tracking",
+    ],
   },
   {
     slug: "safetyspring",
@@ -382,14 +409,15 @@ export const productsData: Product[] = [
     subtitle: "Safety Management System",
     price: 85000,
     priceLabel: "per license",
-    description: "Safety management system for workplace incident tracking and compliance monitoring.",
+    description:
+      "Safety management system for workplace incident tracking and compliance monitoring.",
     icon: Shield,
     images: [safetyspringSoftware],
     highlights: [
       "Incident tracking",
       "Safety compliance",
       "Risk assessment tools",
-      "Training management"
+      "Training management",
     ],
     specifications: [
       "Platform: Cloud SaaS",
@@ -399,7 +427,7 @@ export const productsData: Product[] = [
       "Integration: ERP systems",
       "Users: Role-based access",
       "Storage: Unlimited",
-      "Updates: Automatic"
+      "Updates: Automatic",
     ],
     features: [
       "Incident reporting",
@@ -407,8 +435,8 @@ export const productsData: Product[] = [
       "Safety audits",
       "Training tracking",
       "PPE management",
-      "Contractor management"
-    ]
+      "Contractor management",
+    ],
   },
   {
     slug: "parkspring",
@@ -418,14 +446,15 @@ export const productsData: Product[] = [
     subtitle: "Park Management System",
     price: 110000,
     priceLabel: "per license",
-    description: "Park and facility management software for recreation centers, parks, and public spaces.",
+    description:
+      "Park and facility management software for recreation centers, parks, and public spaces.",
     icon: ParkingCircle,
     images: [parkspringSoftware],
     highlights: [
       "Booking management",
       "Facility scheduling",
       "Payment processing",
-      "Maintenance tracking"
+      "Maintenance tracking",
     ],
     specifications: [
       "Platform: Web & Mobile",
@@ -435,7 +464,7 @@ export const productsData: Product[] = [
       "Users: Unlimited",
       "Languages: Multi-language",
       "API: Available",
-      "Training: Included"
+      "Training: Included",
     ],
     features: [
       "Online booking",
@@ -443,8 +472,8 @@ export const productsData: Product[] = [
       "Membership management",
       "Payment processing",
       "Maintenance logs",
-      "Event management"
-    ]
+      "Event management",
+    ],
   },
 
   // Hardware Products
@@ -455,14 +484,15 @@ export const productsData: Product[] = [
     subcategory: "Printers",
     categoryUrl: "/products/hardware",
     price: 8500,
-    description: "Portable thermal printers with Bluetooth connectivity for printing receipts, labels, and tickets on the go.",
+    description:
+      "Portable thermal printers with Bluetooth connectivity for printing receipts, labels, and tickets on the go.",
     icon: Printer,
     images: [printerFront, printerSide],
     highlights: [
       "Portable and lightweight design",
       "Fast printing speed",
       "Long battery life",
-      "Compatible with multiple devices"
+      "Compatible with multiple devices",
     ],
     specifications: [
       "Connectivity: Bluetooth 5.0",
@@ -472,8 +502,8 @@ export const productsData: Product[] = [
       "Compatibility: Android/iOS/Windows",
       "Commands: ESC/POS",
       "Paper: Thermal paper roll",
-      "Dimensions: Compact portable"
-    ]
+      "Dimensions: Compact portable",
+    ],
   },
   {
     slug: "laser-multifunction-printer",
@@ -482,14 +512,15 @@ export const productsData: Product[] = [
     subcategory: "Printers",
     categoryUrl: "/products/hardware",
     price: 35000,
-    description: "Office laser printer with print, scan, copy, and fax functions. High-volume printing for busy workplaces.",
+    description:
+      "Office laser printer with print, scan, copy, and fax functions. High-volume printing for busy workplaces.",
     icon: Printer,
     images: [laserPrinterImg],
     highlights: [
       "Print, scan, copy & fax",
       "Up to 40 pages per minute",
       "Automatic duplex printing",
-      "WiFi & Ethernet connectivity"
+      "WiFi & Ethernet connectivity",
     ],
     specifications: [
       "Print Speed: 40ppm mono / 20ppm color",
@@ -499,8 +530,8 @@ export const productsData: Product[] = [
       "Duty Cycle: 80,000 pages/month",
       "Connectivity: USB/WiFi/Ethernet",
       "ADF: 50-sheet automatic feeder",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "label-printer",
@@ -509,14 +540,15 @@ export const productsData: Product[] = [
     subcategory: "Printers",
     categoryUrl: "/products/hardware",
     price: 18000,
-    description: "Industrial thermal transfer label printer for barcode labels, shipping labels, and asset tags.",
+    description:
+      "Industrial thermal transfer label printer for barcode labels, shipping labels, and asset tags.",
     icon: Printer,
     images: [labelPrinterImg],
     highlights: [
       "Thermal transfer & direct thermal",
       "Up to 203/300 dpi resolution",
       "Print width up to 108mm",
-      "USB, Ethernet & Bluetooth"
+      "USB, Ethernet & Bluetooth",
     ],
     specifications: [
       "Print Method: Thermal transfer / Direct thermal",
@@ -526,8 +558,8 @@ export const productsData: Product[] = [
       "Media: Labels, tags, wristbands",
       "Connectivity: USB/Ethernet/Bluetooth",
       "Languages: ZPL, EPL, TSPL",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "receipt-printer",
@@ -536,14 +568,15 @@ export const productsData: Product[] = [
     subcategory: "Printers",
     categoryUrl: "/products/hardware",
     price: 12000,
-    description: "High-speed 80mm thermal receipt printer for POS systems, restaurants, and retail checkout counters.",
+    description:
+      "High-speed 80mm thermal receipt printer for POS systems, restaurants, and retail checkout counters.",
     icon: Printer,
     images: [receiptPrinterImg],
     highlights: [
       "250mm/s print speed",
       "Auto-cutter for clean receipts",
       "USB + Ethernet + Serial ports",
-      "Paper-near-end sensor"
+      "Paper-near-end sensor",
     ],
     specifications: [
       "Print Speed: 250mm/second",
@@ -553,8 +586,8 @@ export const productsData: Product[] = [
       "Commands: ESC/POS compatible",
       "Paper Roll: 83mm diameter max",
       "Sensor: Paper-near-end detection",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "cctv-camera-systems",
@@ -564,14 +597,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 35000,
     priceLabel: "from",
-    description: "Professional CCTV surveillance systems with dome and bullet cameras, DVR/NVR recorders for complete security coverage.",
+    description:
+      "Professional CCTV surveillance systems with dome and bullet cameras, DVR/NVR recorders for complete security coverage.",
     icon: Video,
     images: [cctvCameraImg],
     highlights: [
       "HD & 4K resolution options",
       "Night vision capability",
       "Remote viewing via mobile app",
-      "Weather-resistant IP66 rating"
+      "Weather-resistant IP66 rating",
     ],
     specifications: [
       "Resolution: 2MP / 4MP / 8MP options",
@@ -581,8 +615,8 @@ export const productsData: Product[] = [
       "Viewing: Mobile app & web access",
       "Channels: 4/8/16/32 channel systems",
       "Weather Rating: IP66 outdoor rated",
-      "Warranty: 2-year manufacturer"
-    ]
+      "Warranty: 2-year manufacturer",
+    ],
   },
   {
     slug: "dome-cctv-camera",
@@ -591,14 +625,15 @@ export const productsData: Product[] = [
     subcategory: "CCTV",
     categoryUrl: "/products/hardware",
     price: 8500,
-    description: "Indoor/outdoor dome camera with vandal-proof housing, ideal for retail stores, offices, and lobbies.",
+    description:
+      "Indoor/outdoor dome camera with vandal-proof housing, ideal for retail stores, offices, and lobbies.",
     icon: Video,
     images: [cctvDomeImg],
     highlights: [
       "Vandal-proof IK10 housing",
       "Wide-angle 2.8mm lens",
       "Smart IR up to 30m",
-      "PoE powered - single cable install"
+      "PoE powered - single cable install",
     ],
     specifications: [
       "Resolution: 4MP (2560x1440)",
@@ -608,8 +643,8 @@ export const productsData: Product[] = [
       "Power: PoE (IEEE 802.3af)",
       "Compression: H.265+",
       "WDR: 120dB true WDR",
-      "Warranty: 2-year manufacturer"
-    ]
+      "Warranty: 2-year manufacturer",
+    ],
   },
   {
     slug: "bullet-cctv-camera",
@@ -618,14 +653,15 @@ export const productsData: Product[] = [
     subcategory: "CCTV",
     categoryUrl: "/products/hardware",
     price: 7500,
-    description: "Outdoor bullet camera with long-range night vision, perfect for perimeter surveillance and parking lots.",
+    description:
+      "Outdoor bullet camera with long-range night vision, perfect for perimeter surveillance and parking lots.",
     icon: Video,
     images: [cctvBulletImg],
     highlights: [
       "Long-range 50m IR night vision",
       "IP67 weatherproof for outdoor use",
       "Motorized varifocal lens",
-      "Built-in microphone for audio"
+      "Built-in microphone for audio",
     ],
     specifications: [
       "Resolution: 4MP (2688x1520)",
@@ -635,8 +671,8 @@ export const productsData: Product[] = [
       "Audio: Built-in microphone",
       "Compression: H.265+ / H.264+",
       "Power: PoE / 12V DC",
-      "Warranty: 2-year manufacturer"
-    ]
+      "Warranty: 2-year manufacturer",
+    ],
   },
   {
     slug: "ptz-cctv-camera",
@@ -645,14 +681,15 @@ export const productsData: Product[] = [
     subcategory: "CCTV",
     categoryUrl: "/products/hardware",
     price: 45000,
-    description: "Pan-Tilt-Zoom camera with 25x optical zoom and auto-tracking for large area surveillance.",
+    description:
+      "Pan-Tilt-Zoom camera with 25x optical zoom and auto-tracking for large area surveillance.",
     icon: Video,
     images: [cctvPtzImg],
     highlights: [
       "25x optical zoom",
       "360° continuous pan",
       "Auto-tracking moving objects",
-      "200m IR night vision range"
+      "200m IR night vision range",
     ],
     specifications: [
       "Resolution: 4MP (2560x1440)",
@@ -662,8 +699,8 @@ export const productsData: Product[] = [
       "IR Range: 200m",
       "Speed: 240°/s pan speed",
       "Presets: 300 preset positions",
-      "Protection: IP66 / IK10"
-    ]
+      "Protection: IP66 / IK10",
+    ],
   },
   {
     slug: "nvr-recorder",
@@ -673,14 +710,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 25000,
     priceLabel: "from",
-    description: "Network video recorder for IP camera systems with remote viewing and intelligent playback.",
+    description:
+      "Network video recorder for IP camera systems with remote viewing and intelligent playback.",
     icon: Video,
     images: [cctvNvrImg],
     highlights: [
       "Up to 32 channel recording",
       "4K video output",
       "Remote mobile app viewing",
-      "Smart search & playback"
+      "Smart search & playback",
     ],
     specifications: [
       "Channels: 8/16/32 options",
@@ -690,8 +728,8 @@ export const productsData: Product[] = [
       "Bandwidth: 256Mbps incoming",
       "Network: 2x Gigabit Ethernet",
       "PoE: Built-in PoE ports (select models)",
-      "Warranty: 3-year manufacturer"
-    ]
+      "Warranty: 3-year manufacturer",
+    ],
   },
   {
     slug: "barcode-scanners",
@@ -701,14 +739,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 4500,
     priceLabel: "from",
-    description: "Professional handheld barcode and QR code scanners for retail, warehouse, and inventory management applications.",
+    description:
+      "Professional handheld barcode and QR code scanners for retail, warehouse, and inventory management applications.",
     icon: Monitor,
     images: [barcodeScannerImg],
     highlights: [
       "1D and 2D barcode support",
       "Fast scanning speed",
       "USB and wireless options",
-      "Durable construction"
+      "Durable construction",
     ],
     specifications: [
       "Scan Type: 1D/2D/QR codes",
@@ -718,8 +757,8 @@ export const productsData: Product[] = [
       "Durability: 1.5m drop tested",
       "Battery: 2000mAh (wireless model)",
       "Compatibility: Windows/Mac/Android/iOS",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "wireless-barcode-scanner",
@@ -728,14 +767,15 @@ export const productsData: Product[] = [
     subcategory: "Scanners",
     categoryUrl: "/products/hardware",
     price: 7500,
-    description: "Ergonomic wireless barcode scanner with charging cradle, ideal for warehouse and retail inventory management.",
+    description:
+      "Ergonomic wireless barcode scanner with charging cradle, ideal for warehouse and retail inventory management.",
     icon: Monitor,
     images: [wirelessScannerImg],
     highlights: [
       "2.4GHz wireless + Bluetooth dual mode",
       "Up to 100m wireless range",
       "400,000 barcode offline storage",
-      "16-hour continuous battery life"
+      "16-hour continuous battery life",
     ],
     specifications: [
       "Scan Type: 1D/2D/QR codes",
@@ -745,8 +785,8 @@ export const productsData: Product[] = [
       "Battery: 2200mAh, 16hr continuous",
       "Drop Test: 1.8m to concrete",
       "IP Rating: IP54 dust/splash proof",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "document-scanner",
@@ -755,14 +795,15 @@ export const productsData: Product[] = [
     subcategory: "Scanners",
     categoryUrl: "/products/hardware",
     price: 28000,
-    description: "High-speed duplex document scanner for digitizing receipts, invoices, contracts, and ID cards.",
+    description:
+      "High-speed duplex document scanner for digitizing receipts, invoices, contracts, and ID cards.",
     icon: Monitor,
     images: [documentScannerImg],
     highlights: [
       "40 pages per minute duplex scanning",
       "Automatic document feeder (50 sheets)",
       "OCR text recognition included",
-      "Scan to cloud, email, or folder"
+      "Scan to cloud, email, or folder",
     ],
     specifications: [
       "Speed: 40ppm / 80ipm (duplex)",
@@ -772,8 +813,8 @@ export const productsData: Product[] = [
       "Output: PDF, JPEG, TIFF, searchable PDF",
       "Connectivity: USB 3.0 / WiFi",
       "Software: OCR & document management",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "fixed-mount-scanner",
@@ -782,14 +823,15 @@ export const productsData: Product[] = [
     subcategory: "Scanners",
     categoryUrl: "/products/hardware",
     price: 12000,
-    description: "Hands-free countertop barcode scanner for high-volume retail checkout and self-service kiosks.",
+    description:
+      "Hands-free countertop barcode scanner for high-volume retail checkout and self-service kiosks.",
     icon: Monitor,
     images: [fixedScannerImg],
     highlights: [
       "Hands-free presentation scanning",
       "Omnidirectional scan pattern",
       "Reads phone screens & paper",
-      "Compact countertop design"
+      "Compact countertop design",
     ],
     specifications: [
       "Scan Type: 1D/2D omnidirectional",
@@ -799,8 +841,8 @@ export const productsData: Product[] = [
       "Trigger: Auto-sense / manual",
       "Dimensions: 75 x 75 x 155mm",
       "Weight: 210g",
-      "Warranty: 2-year manufacturer"
-    ]
+      "Warranty: 2-year manufacturer",
+    ],
   },
   {
     slug: "cs30-android-pos",
@@ -809,14 +851,15 @@ export const productsData: Product[] = [
     subcategory: "POS Systems",
     categoryUrl: "/products/hardware",
     price: 32000,
-    description: "All-in-one Android POS terminal with integrated printer and multiple connectivity options.",
+    description:
+      "All-in-one Android POS terminal with integrated printer and multiple connectivity options.",
     icon: Monitor,
     images: [androidPosImg],
     highlights: [
       "All-in-one design",
       "Built-in thermal printer",
       "Multiple payment options",
-      "4G connectivity"
+      "4G connectivity",
     ],
     specifications: [
       "OS: Android 11",
@@ -826,8 +869,8 @@ export const productsData: Product[] = [
       "Cameras: Front & rear",
       "Payment: NFC/MSR/Chip reader",
       "Battery: Rechargeable",
-      "Apps: Google Play certified"
-    ]
+      "Apps: Google Play certified",
+    ],
   },
   {
     slug: "windows-pos-terminal",
@@ -836,25 +879,26 @@ export const productsData: Product[] = [
     subcategory: "POS Systems",
     categoryUrl: "/products/hardware",
     price: 55000,
-    description: "Professional Windows-based POS terminal with 15.6\" touchscreen, perfect for restaurants and retail stores.",
+    description:
+      'Professional Windows-based POS terminal with 15.6" touchscreen, perfect for restaurants and retail stores.',
     icon: Monitor,
     images: [windowsPosImg],
     highlights: [
-      "15.6\" capacitive touchscreen",
+      '15.6" capacitive touchscreen',
       "Intel Celeron / Core i3 processor",
       "Fanless silent operation",
-      "Multiple peripheral ports"
+      "Multiple peripheral ports",
     ],
     specifications: [
       "OS: Windows 10/11 IoT",
-      "Display: 15.6\" capacitive touch",
+      'Display: 15.6" capacitive touch',
       "Processor: Intel Celeron J4125 / i3",
       "RAM: 4GB / 8GB DDR4",
       "Storage: 128GB / 256GB SSD",
       "Ports: USB x6, COM x2, LAN, VGA",
       "Peripherals: MSR, VFD display optional",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "cash-drawer",
@@ -863,14 +907,15 @@ export const productsData: Product[] = [
     subcategory: "POS Systems",
     categoryUrl: "/products/hardware",
     price: 6500,
-    description: "Heavy-duty metal cash drawer with automatic open feature, compatible with all POS systems and receipt printers.",
+    description:
+      "Heavy-duty metal cash drawer with automatic open feature, compatible with all POS systems and receipt printers.",
     icon: Monitor,
     images: [cashDrawerImg],
     highlights: [
       "Heavy-duty steel construction",
       "5 bill / 8 coin compartments",
       "Auto-open via printer signal",
-      "Key lock for security"
+      "Key lock for security",
     ],
     specifications: [
       "Material: Cold-rolled steel",
@@ -880,8 +925,8 @@ export const productsData: Product[] = [
       "Dimensions: 410 x 415 x 100mm",
       "Weight: 6.5kg",
       "Manual Open: Key or button",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "network-equipment",
@@ -891,14 +936,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 15000,
     priceLabel: "from",
-    description: "Industrial-grade networking solutions for connecting weighing systems and IoT devices.",
+    description:
+      "Industrial-grade networking solutions for connecting weighing systems and IoT devices.",
     icon: Wifi,
     images: [networkEquipmentImg],
     highlights: [
       "Industrial-grade reliability",
       "Wide temperature range",
       "PoE support",
-      "DIN rail mounting"
+      "DIN rail mounting",
     ],
     specifications: [
       "Type: Switches, Routers, AP",
@@ -908,8 +954,8 @@ export const productsData: Product[] = [
       "Mounting: DIN rail/wall",
       "Management: Web/SNMP",
       "Redundancy: Dual power input",
-      "Certification: Industrial rated"
-    ]
+      "Certification: Industrial rated",
+    ],
   },
   {
     slug: "wifi-access-point",
@@ -918,14 +964,15 @@ export const productsData: Product[] = [
     subcategory: "Networking",
     categoryUrl: "/products/hardware",
     price: 12000,
-    description: "Enterprise-grade ceiling-mounted WiFi 6 access point for seamless wireless coverage in offices and warehouses.",
+    description:
+      "Enterprise-grade ceiling-mounted WiFi 6 access point for seamless wireless coverage in offices and warehouses.",
     icon: Wifi,
     images: [wifiAccessPointImg],
     highlights: [
       "WiFi 6 (802.11ax) support",
       "Up to 150 concurrent clients",
       "PoE powered — no power cable needed",
-      "Centralized cloud management"
+      "Centralized cloud management",
     ],
     specifications: [
       "Standard: WiFi 6 (802.11ax)",
@@ -935,8 +982,8 @@ export const productsData: Product[] = [
       "Mounting: Ceiling / wall",
       "Management: Cloud controller",
       "Security: WPA3, VLAN, ACL",
-      "Warranty: 2-year manufacturer"
-    ]
+      "Warranty: 2-year manufacturer",
+    ],
   },
   {
     slug: "managed-network-switch",
@@ -946,14 +993,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 22000,
     priceLabel: "from",
-    description: "24-port Gigabit managed PoE switch for powering IP cameras, access points, and VoIP phones.",
+    description:
+      "24-port Gigabit managed PoE switch for powering IP cameras, access points, and VoIP phones.",
     icon: Wifi,
     images: [networkSwitchImg],
     highlights: [
       "24 Gigabit PoE+ ports",
       "370W total PoE budget",
       "Layer 2+ managed features",
-      "Rack-mountable 1U design"
+      "Rack-mountable 1U design",
     ],
     specifications: [
       "Ports: 24x Gigabit PoE+ / 4x SFP",
@@ -961,10 +1009,10 @@ export const productsData: Product[] = [
       "Switching: 56Gbps capacity",
       "Management: Web/CLI/SNMP",
       "Features: VLAN, QoS, IGMP, LAG",
-      "Mounting: 19\" rack (1U)",
+      'Mounting: 19" rack (1U)',
       "Fans: Smart fan control",
-      "Warranty: Limited lifetime"
-    ]
+      "Warranty: Limited lifetime",
+    ],
   },
   {
     slug: "server-rack-cabinet",
@@ -974,14 +1022,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 35000,
     priceLabel: "from",
-    description: "Professional server rack cabinet for organizing network switches, patch panels, servers, and UPS units.",
+    description:
+      "Professional server rack cabinet for organizing network switches, patch panels, servers, and UPS units.",
     icon: Wifi,
     images: [serverRackImg],
     highlights: [
       "12U / 22U / 42U size options",
       "Lockable front & rear doors",
       "Built-in cable management",
-      "Ventilated with fan option"
+      "Ventilated with fan option",
     ],
     specifications: [
       "Sizes: 12U / 22U / 42U",
@@ -991,8 +1040,8 @@ export const productsData: Product[] = [
       "Doors: Perforated front, solid rear",
       "Accessories: Shelves, PDU, fans",
       "Material: Cold-rolled steel",
-      "Warranty: 2-year manufacturer"
-    ]
+      "Warranty: 2-year manufacturer",
+    ],
   },
 
   // Computers & Laptops
@@ -1004,25 +1053,26 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 65000,
     priceLabel: "from",
-    description: "Professional business laptop with Intel Core i5 processor, perfect for office productivity and fieldwork.",
+    description:
+      "Professional business laptop with Intel Core i5 processor, perfect for office productivity and fieldwork.",
     icon: Monitor,
     images: [laptopImg],
     highlights: [
       "Intel Core i5/i7 processor options",
       "8GB/16GB RAM configurations",
       "256GB/512GB SSD storage",
-      "Full HD 14-inch display"
+      "Full HD 14-inch display",
     ],
     specifications: [
       "Processor: Intel Core i5-1335U / i7-1355U",
       "RAM: 8GB / 16GB DDR4",
       "Storage: 256GB / 512GB NVMe SSD",
-      "Display: 14\" FHD IPS (1920x1080)",
+      'Display: 14" FHD IPS (1920x1080)',
       "Battery: Up to 10 hours",
       "OS: Windows 11 Pro",
       "Ports: USB-C, USB-A, HDMI, Ethernet",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "desktop-computer",
@@ -1032,25 +1082,26 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 55000,
     priceLabel: "from",
-    description: "Complete desktop PC setup with monitor, keyboard, and mouse — ideal for office and business use.",
+    description:
+      "Complete desktop PC setup with monitor, keyboard, and mouse — ideal for office and business use.",
     icon: Monitor,
     images: [desktopPcImg],
     highlights: [
       "Complete setup with peripherals",
       "Powerful Intel Core processor",
       "Expandable storage and RAM",
-      "Multiple display output"
+      "Multiple display output",
     ],
     specifications: [
       "Processor: Intel Core i5-12400",
       "RAM: 8GB DDR4 (expandable to 64GB)",
       "Storage: 512GB SSD + 1TB HDD",
-      "Monitor: 21.5\" FHD included",
+      'Monitor: 21.5" FHD included',
       "Graphics: Intel UHD 730",
       "OS: Windows 11 Pro",
       "Ports: USB 3.0, HDMI, VGA, LAN",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "all-in-one-pc",
@@ -1059,25 +1110,26 @@ export const productsData: Product[] = [
     subcategory: "Computers",
     categoryUrl: "/products/hardware",
     price: 78000,
-    description: "Sleek all-in-one desktop with built-in 23.8\" display, saving desk space while delivering powerful performance.",
+    description:
+      'Sleek all-in-one desktop with built-in 23.8" display, saving desk space while delivering powerful performance.',
     icon: Monitor,
     images: [allInOnePcImg],
     highlights: [
       "Space-saving all-in-one design",
-      "23.8\" Full HD touchscreen option",
+      '23.8" Full HD touchscreen option',
       "Built-in webcam and speakers",
-      "Silent operation"
+      "Silent operation",
     ],
     specifications: [
       "Processor: Intel Core i5-1240P",
       "RAM: 16GB DDR4",
       "Storage: 512GB NVMe SSD",
-      "Display: 23.8\" FHD IPS (touch optional)",
+      'Display: 23.8" FHD IPS (touch optional)',
       "Webcam: Built-in FHD with mic",
       "Speakers: Built-in stereo",
       "OS: Windows 11 Pro",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
 
   // More Accessories
@@ -1089,14 +1141,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 500,
     priceLabel: "from",
-    description: "Complete range of USB, HDMI, Ethernet, and power cables plus adapters for all connectivity needs.",
+    description:
+      "Complete range of USB, HDMI, Ethernet, and power cables plus adapters for all connectivity needs.",
     icon: Monitor,
     images: [cablesAdaptersImg],
     highlights: [
       "USB-A, USB-C, Micro-USB cables",
       "HDMI & DisplayPort cables",
       "Ethernet Cat5e/Cat6 cables",
-      "Power adapters and chargers"
+      "Power adapters and chargers",
     ],
     specifications: [
       "USB Cables: Type-A, Type-C, Micro",
@@ -1106,8 +1159,8 @@ export const productsData: Product[] = [
       "Power: 12V/24V adapters",
       "Converters: USB-to-Serial, HDMI-to-VGA",
       "Quality: Gold-plated connectors",
-      "Warranty: 6-month replacement"
-    ]
+      "Warranty: 6-month replacement",
+    ],
   },
   {
     slug: "ups-power-backup",
@@ -1117,14 +1170,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 12000,
     priceLabel: "from",
-    description: "Uninterruptible power supply units to protect your equipment from power surges and outages.",
+    description:
+      "Uninterruptible power supply units to protect your equipment from power surges and outages.",
     icon: Monitor,
     images: [upsUnitImg],
     highlights: [
       "Surge and spike protection",
       "Battery backup during outages",
       "Auto voltage regulation",
-      "Multiple outlet options"
+      "Multiple outlet options",
     ],
     specifications: [
       "Capacity: 650VA / 1000VA / 1500VA / 3000VA",
@@ -1134,8 +1188,8 @@ export const productsData: Product[] = [
       "AVR: Automatic voltage regulation",
       "Battery: Sealed lead-acid",
       "Runtime: Up to 30 min (half load)",
-      "Warranty: 2-year manufacturer"
-    ]
+      "Warranty: 2-year manufacturer",
+    ],
   },
   {
     slug: "mounts-and-stands",
@@ -1145,14 +1199,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 3500,
     priceLabel: "from",
-    description: "Ergonomic monitor mounts, laptop stands, and display brackets for comfortable workstation setups.",
+    description:
+      "Ergonomic monitor mounts, laptop stands, and display brackets for comfortable workstation setups.",
     icon: Monitor,
     images: [mountsStandsImg],
     highlights: [
       "Monitor arm mounts (single/dual)",
       "Laptop stands and risers",
       "VESA compatible brackets",
-      "Cable management included"
+      "Cable management included",
     ],
     specifications: [
       "Monitor Arms: Single & dual options",
@@ -1162,8 +1217,8 @@ export const productsData: Product[] = [
       "Laptop Stands: 10-17 inch support",
       "Material: Aluminum alloy",
       "Clamp: Desk clamp or grommet",
-      "Warranty: 1-year manufacturer"
-    ]
+      "Warranty: 1-year manufacturer",
+    ],
   },
   {
     slug: "accessories-general",
@@ -1173,14 +1228,15 @@ export const productsData: Product[] = [
     categoryUrl: "/products/hardware",
     price: 2500,
     priceLabel: "from",
-    description: "Complete range of accessories including protective cases, labels, ribbons, and installation kits.",
+    description:
+      "Complete range of accessories including protective cases, labels, ribbons, and installation kits.",
     icon: Monitor,
     images: [accessoriesImg],
     highlights: [
       "Wide range of options",
       "Quality components",
       "Compatible with all systems",
-      "Bulk ordering available"
+      "Bulk ordering available",
     ],
     specifications: [
       "Cases: Protective & transport",
@@ -1190,7 +1246,7 @@ export const productsData: Product[] = [
       "Power: Adapters & UPS units",
       "Cleaning: Screen & lens kits",
       "Storage: Memory cards & drives",
-      "Warranty: Component specific"
-    ]
-  }
+      "Warranty: Component specific",
+    ],
+  },
 ];
